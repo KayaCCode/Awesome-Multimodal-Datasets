@@ -145,6 +145,7 @@ SFT, preference optimization and RL are all forms of post-training. Stage tags b
 | [HowTo100M](https://arxiv.org/abs/1906.03327) | Video, Text | 136 M clips / 1.22 M videos · 2019 | Weak supervision | Pending |
 | [MMAD(Industry)](https://github.com/jam-cc/MMAD) | Image, Text | 8,366 industrial images; 39,672 multiple-choice questions · 2024 | Not verified | Pending |
 | [MMSci](https://github.com/Leezekun/MMSci) | Image, Text | 200 K Q-V · 2024 | Not verified | Pending |
+| [IVG-Bench](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) | Video, Text | 315 interactive episodes · 2026 | Simulated users | Pending |
 
 ## Pending clarification
 
